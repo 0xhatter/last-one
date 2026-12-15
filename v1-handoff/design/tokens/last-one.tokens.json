@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "name": "Last One",
+    "version": "1.0",
+    "date": "2026-12-11",
+    "units": "CSS px / SwiftUI pt unless noted",
+    "brandStatus": "Reference branding; replace or clear before distribution"
+  },
+  "color": {
+    "web": {
+      "skyTop": "oklch(58% 0.09 255)",
+      "skyMid": "oklch(72% 0.12 255)",
+      "skyLow": "oklch(80% 0.07 245)",
+      "paper": "oklch(91% 0.025 83)",
+      "paperDeep": "oklch(82% 0.025 80)",
+      "ink": "oklch(20% 0.012 70)",
+      "inkSoft": "oklch(38% 0.015 70)",
+      "filter": "oklch(70% 0.12 60)",
+      "ember": "oklch(56% 0.19 32)",
+      "packRed": "oklch(47% 0.19 29)"
+    },
+    "native": {
+      "packRed": "#B01313",
+      "packRedDark": "#7A0909",
+      "packInk": "#1B1817",
+      "packPaper": "#F5F1E8",
+      "packPaperShadow": "#E0DDD1",
+      "cigarettePaper": "#F5F1E3",
+      "cigarettePaperShadow": "#CCC7B8",
+      "cigaretteFilter": "#B86E2E",
+      "packCrest": "#4D4026",
+      "foilLight": "#CCCCC2",
+      "foilShadow": "#6E706B",
+      "filterShadow": "#7A3D17",
+      "filterLight": "#D19147",
+      "filterFleck": "#E8BD75B8",
+      "filterBandShadow": "#6E522B",
+      "filterBandLight": "#D4AD63"
+    }
+  },
+  "size": {
+    "widget390": {
+      "width": 338,
+      "height": 158
+    },
+    "widget430": {
+      "width": 364,
+      "height": 170
+    },
+    "widgetMaxWidth": 364,
+    "widgetMinHeight": 148,
+    "packMaxWidth": 102,
+    "packWidthRatio": 0.76,
+    "packLidRatio": 0.31,
+    "packSleeveRatio": 0.7,
+    "chamberHeight": 35,
+    "chamberTop": 7,
+    "chamberSideInset": 5,
+    "cigaretteWidth": 9,
+    "cigaretteMinWidth": 4,
+    "cigaretteFullHeight": 32,
+    "cigaretteHalfHeight": 23,
+    "filterHeight": 12,
+    "bandHeight": 2,
+    "visibleCigaretteLimit": 8,
+    "touchTarget": 44,
+    "logButtonMinHeight": 44,
+    "weekFooterHeight": 28
+  },
+  "spacing": {
+    "widgetTop": 12,
+    "widgetHorizontal": 16,
+    "widgetBottom": 10,
+    "mainColumnGap": 12,
+    "logButtonGap": 7,
+    "cigaretteGap": 2,
+    "weekGap": 5
+  },
+  "radius": {
+    "widget": 24,
+    "packTop": 6,
+    "packBottom": 8,
+    "nativePack": 7,
+    "logButton": 12,
+    "chamber": 3,
+    "cigarette": 4
+  },
+  "typography": {
+    "interface": "-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif",
+    "pack": "Bodoni 72, Didot, Times New Roman, serif",
+    "kicker": {
+      "size": 11,
+      "weight": 700,
+      "trackingEm": 0.13
+    },
+    "count": {
+      "size": 38,
+      "weight": 700,
+      "trackingEm": -0.045,
+      "numeric": "tabular"
+    },
+    "bodySmall": {
+      "size": 11,
+      "weight": 500
+    },
+    "buttonAmountWeb": {
+      "size": 19,
+      "weight": 750
+    },
+    "buttonAmountNative": {
+      "size": 18,
+      "weight": 700
+    },
+    "buttonTitle": {
+      "size": 11,
+      "weight": 650
+    },
+    "packBrand": {
+      "sizeMin": 21,
+      "sizeMax": 27,
+      "weight": 700,
+      "webScaleX": 0.72,
+      "nativeScaleX": 0.78
+    },
+    "packVariant": {
+      "size": 8,
+      "weight": 750,
+      "trackingEm": 0.25
+    }
+  },
+  "motion": {
+    "cigaretteInMs": 240,
+    "countPressMs": 180,
+    "buttonPressMs": 140,
+    "historyFillMs": 240,
+    "pressedScaleLog": 0.97,
+    "pressedScaleUndo": 0.94,
+    "webVibrateAddMs": 12,
+    "webVibrateUndoMs": 8
+  },
+  "data": {
+    "halfUnits": 1,
+    "fullUnits": 2,
+    "historyDays": 7,
+    "webClockMs": 15000,
+    "noticeMs": 3500,
+    "summaryLimit": 1000
+  }
+}

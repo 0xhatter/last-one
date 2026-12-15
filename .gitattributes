@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
+*.sh text eol=lf
+
+# Keep the v1 archive and generated previews out of language stats and diffs.
+v1-handoff/** linguist-vendored
+design/*.html linguist-documentation
+*.svg linguist-generated

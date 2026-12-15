@@ -1,0 +1,16 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "today's cigarette count with halves, +½ and +1 buttons, undo, time since last, last 7 days",
+  "asked": "use the app's current pack design, not the old flat one: realistic flip-top pack at real proportions, lid standing open, white collar with cut-out, crumpled foil, filter tips with round ends, red medallion with gold laurel, Last One serif wordmark, red double rule",
+  "ownLook": true,
+  "theme": false,
+  "build": "water",
+  "things": ["flip-top pack", "open lid", "white collar", "foil", "filter tips", "red medallion"],
+  "ideas": [
+    {"name": "Real open pack", "body": "realistic open flip-top: cardboard lid standing open above, collar with cut-out, foil, round filter tips, carton front with red medallion and wordmark", "holds": "each filter tip is one entry today, halves sit lower; count beside the pack", "detail": "no crest, no chevron, no shadow glow", "own": false, "ground": "#FBFAF6 #C0141C #A6853F #141212 / dark #1A1717", "type": "default", "rows": "7 day bars on one base line", "fit": 5, "calm": false},
+    {"name": "Closed pack", "body": "the pack with its red lid shut, count on the lid", "holds": "count on the lid", "detail": "tips hidden", "own": false, "ground": "#FBFAF6 #C0141C / dark #1A1717", "type": "default", "rows": "day bars", "fit": 3, "calm": false},
+    {"name": "Carton face", "body": "the front of the carton as the widget ground with medallion and double rule", "holds": "count in the medallion", "detail": "no tips", "own": false, "ground": "#FDFCFA #C0141C #A6853F / dark #1A1717", "type": "default", "rows": "day bars", "fit": 3, "calm": false},
+    {"name": "Plain card", "body": "white card, ink count, red buttons and bars", "holds": "count left, bars right", "detail": "no motif", "own": false, "ground": "#FFFFFF #141212 #C0141C / dark #1C1A1A", "type": "default", "rows": "bars with letters", "fit": 4, "calm": true}
+  ]
+}

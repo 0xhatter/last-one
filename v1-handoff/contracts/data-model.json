@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "name": "Last One data contracts",
+    "version": "1.0",
+    "date": "2026-12-11",
+    "countingRule": "1 = half cigarette; 2 = one full cigarette"
+  },
+  "webEntry": {
+    "id": 123,
+    "day": "2026-12-11",
+    "units": 2,
+    "createdAt": " transported as a Date through Superjson"
+  },
+  "summaryInput": {
+    "trackerId": "lowercase UUID-style identifier, 36–64 characters",
+    "startDay": "2026-12-05",
+    "endDay": "2026-12-11"
+  },
+  "addInput": {
+    "trackerId": "lowercase UUID-style identifier",
+    "day": "2026-12-11",
+    "units": 1
+  },
+  "undoInput": {
+    "trackerId": "lowercase UUID-style identifier",
+    "day": "2026-12-11"
+  },
+  "nativeEntry": {
+    "id": "UUID",
+    "createdAt": "absolute Date timestamp",
+    "units": 1
+  },
+  "nativeStorage": {
+    "appGroupPlaceholder": "group.com.example.LastOne",
+    "userDefaultsKey": "cigaretteEntries.v1",
+    "encoding": "JSON array of nativeEntry values",
+    "loadOrder": "ascending createdAt"
+  },
+  "formatExamples": [
+    {"units": 0, "display": "0"},
+    {"units": 1, "display": "0.5"},
+    {"units": 2, "display": "1"},
+    {"units": 3, "display": "1.5"},
+    {"units": 5, "display": "2.5"}
+  ],
+  "history": {
+    "days": 7,
+    "includesToday": true,
+    "order": "oldest to newest",
+    "webRange": "inclusive startDay/endDay",
+    "nativeGrouping": "Calendar.current same-day comparison"
+  }
+}

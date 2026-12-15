@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" aria-labelledby="title desc">
+<title id="title">Last One open cigarette pack</title><desc id="desc">Editable vector flip-top pack with lid, recessed foil chamber, three cigarettes, folded sleeve, and reference branding.</desc>
+
+<defs>
+  <linearGradient id="widgetBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F3F0E9"/><stop offset="1" stop-color="#E4E0D6"/></linearGradient>
+  <linearGradient id="redShell" x1="0" x2="1"><stop stop-color="#7A0909"/><stop offset=".18" stop-color="#C51B1B"/><stop offset=".78" stop-color="#A90F0F"/><stop offset="1" stop-color="#650707"/></linearGradient>
+  <linearGradient id="redLid" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#C52222"/><stop offset="1" stop-color="#8C0C0C"/></linearGradient>
+  <linearGradient id="paper" x1="0" x2="1"><stop stop-color="#DDD9CE"/><stop offset=".38" stop-color="#FAF8F1"/><stop offset=".65" stop-color="#F2EFE6"/><stop offset="1" stop-color="#D5D0C4"/></linearGradient>
+  <linearGradient id="roof" x1="0" x2="1"><stop stop-color="#8B0B0B"/><stop offset=".45" stop-color="#C71616"/><stop offset="1" stop-color="#940C0C"/></linearGradient>
+  <linearGradient id="chamber" x1="0" x2="1"><stop stop-color="#151413"/><stop offset=".48" stop-color="#3D3B38"/><stop offset="1" stop-color="#11100F"/></linearGradient>
+  <linearGradient id="foil" x1="0" x2="1"><stop stop-color="#6E706B"/><stop offset=".45" stop-color="#CCCCC2"/><stop offset="1" stop-color="#73746E"/></linearGradient>
+  <linearGradient id="cork" x1="0" x2="1"><stop stop-color="#7A3D17"/><stop offset=".42" stop-color="#D19147"/><stop offset=".68" stop-color="#B86E2E"/><stop offset="1" stop-color="#713512"/></linearGradient>
+  <linearGradient id="cigPaper" x1="0" x2="1"><stop stop-color="#CCC7B8"/><stop offset=".36" stop-color="#F5F1E3"/><stop offset=".55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C5C0B2"/></linearGradient>
+  <linearGradient id="band" x1="0" x2="1"><stop stop-color="#6E522B"/><stop offset=".5" stop-color="#D4AD63"/><stop offset="1" stop-color="#73562C"/></linearGradient>
+  <filter id="shadow" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="3" dy="5" stdDeviation="3" flood-color="#1B1817" flood-opacity=".3"/></filter>
+  <filter id="softShadow" x="-30%" y="-50%" width="160%" height="200%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#263449" flood-opacity=".22"/></filter>
+  <pattern id="paperGrain" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(17)"><path d="M0 1H7" stroke="#514D43" stroke-opacity=".035" stroke-width=".6"/></pattern>
+  <pattern id="corkFlecks" width="4" height="5" patternUnits="userSpaceOnUse"><ellipse cx=".8" cy="1.4" rx=".55" ry=".8" fill="#E8BD75" opacity=".72"/><ellipse cx="3.2" cy="3.8" rx=".45" ry=".65" fill="#6A3012" opacity=".45"/></pattern>
+</defs>
+<g id="open-pack" transform="translate(24 18) scale(1)" data-component="flip-top-pack">
+  <rect x="3" y="5" width="102" height="106" rx="7" fill="#1B1817" opacity=".18"/>
+  <rect x="0" y="0" width="102" height="106" rx="7" fill="url(#redShell)"/>
+  <g id="open-pack-lid" data-layer="lid">
+    <rect x="-.5" y="-.5" width="103" height="33.4" rx="5" fill="url(#redLid)" stroke="#5F1616" stroke-width=".7"/>
+    <path d="M4 3H98L99 10H3Z" fill="#ED6B6B" opacity=".25"/>
+    <path d="M25 0L48 0L37 32L18 32Z" fill="#FFFFFF" opacity=".08"/>
+    <path d="M5 30H97" stroke="#4D0909" stroke-opacity=".75"/><path d="M5 31H97" stroke="#F59A9A" stroke-opacity=".28"/>
+  </g>
+  <g id="open-pack-chamber" data-layer="recessed-chamber">
+    <rect x="5" y="7" width="92" height="35" rx="3" fill="url(#chamber)" stroke="#11100F"/>
+    <path d="M6 16L14 12L22 16L32 12L43 16L54 11L66 16L78 12L96 16V42H6Z" fill="url(#foil)" opacity=".82"/>
+    <path d="M11 17L25 38M28 15L43 38M52 15L64 38M74 16L88 38" stroke="#FFFFFF" stroke-opacity=".13" stroke-width="2"/>
+  </g>
+  <g id="open-pack-cigarettes" data-layer="cigarettes"><g id="open-pack-cigarette-1" transform="translate(35.5 18) scale(1)" data-kind="half-cigarette">
+  <rect x="0" y="0" width="9" height="23" rx="2" fill="url(#cigPaper)" stroke="#6E522B" stroke-opacity=".62" stroke-width=".5"/>
+  <rect x="-.25" y="0" width="9.5" height="12" rx="2" fill="url(#cork)"/>
+  <rect x="-.25" y="0" width="9.5" height="12" rx="2" fill="url(#corkFlecks)"/>
+  <path d="M1 1H8" stroke="#FFF4D9" stroke-opacity=".55" stroke-width=".7"/>
+  <rect x="0" y="12" width="9" height="2" fill="url(#band)"/>
+  <path d="M0 12H9M0 14H9" stroke="#FFF4D9" stroke-opacity=".45" stroke-width=".4"/>
+  <rect x=".6" y="14" width=".7" height="9" fill="#FFFFFF" opacity=".5"/>
+</g><g id="open-pack-cigarette-2" transform="translate(46.5 8) scale(1)" data-kind="full-cigarette">
+  <rect x="0" y="0" width="9" height="32" rx="2" fill="url(#cigPaper)" stroke="#6E522B" stroke-opacity=".62" stroke-width=".5"/>
+  <rect x="-.25" y="0" width="9.5" height="12" rx="2" fill="url(#cork)"/>
+  <rect x="-.25" y="0" width="9.5" height="12" rx="2" fill="url(#corkFlecks)"/>
+  <path d="M1 1H8" stroke="#FFF4D9" stroke-opacity=".55" stroke-width=".7"/>
+  <rect x="0" y="12" width="9" height="2" fill="url(#band)"/>
+  <path d="M0 12H9M0 14H9" stroke="#FFF4D9" stroke-opacity=".45" stroke-width=".4"/>
+  <rect x=".6" y="14" width=".7" height="18" fill="#FFFFFF" opacity=".5"/>
+</g><g id="open-pack-cigarette-3" transform="translate(57.5 10) scale(1)" data-kind="full-cigarette">
+  <rect x="0" y="0" width="9" height="32" rx="2" fill="url(#cigPaper)" stroke="#6E522B" stroke-opacity=".62" stroke-width=".5"/>
+  <rect x="-.25" y="0" width="9.5" height="12" rx="2" fill="url(#cork)"/>
+  <rect x="-.25" y="0" width="9.5" height="12" rx="2" fill="url(#corkFlecks)"/>
+  <path d="M1 1H8" stroke="#FFF4D9" stroke-opacity=".55" stroke-width=".7"/>
+  <rect x="0" y="12" width="9" height="2" fill="url(#band)"/>
+  <path d="M0 12H9M0 14H9" stroke="#FFF4D9" stroke-opacity=".45" stroke-width=".4"/>
+  <rect x=".6" y="14" width=".7" height="18" fill="#FFFFFF" opacity=".5"/>
+</g></g>
+  <g id="open-pack-sleeve" data-layer="folded-paper-sleeve">
+    <path d="M-.5 31.5H102.5V99.5Q102.5 106.5 96 106.5H6Q-.5 106.5-.5 100Z" fill="url(#paper)" stroke="#777064" stroke-opacity=".65" stroke-width=".7"/>
+    <path d="M-.5 31.5H102.5V99.5Q102.5 106.5 96 106.5H6Q-.5 106.5-.5 100Z" fill="url(#paperGrain)"/>
+    <path d="M0 33.5H102V64.5L51 33.5L0 64.5Z" fill="url(#roof)"/>
+    <path d="M0 32H102V35H0Z" fill="#FFFFFF" opacity=".8"/><path d="M0 35H102" stroke="#5B5247" stroke-opacity=".25"/>
+    <text x="51" y="58" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="6" fill="#4D4026">PM</text>
+    <text x="51" y="79" text-anchor="middle" font-family="Didot,'Times New Roman',serif" font-size="25" font-weight="700" letter-spacing="-1.5" textLength="76" lengthAdjust="spacingAndGlyphs" fill="#1B1817">Marlboro</text>
+    <text x="51" y="95" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="2" fill="#B01313">RED</text>
+    <path d="M3 102H99" stroke="#8D8578" stroke-opacity=".45"/><path d="M3 103H99" stroke="#FFFFFF" stroke-opacity=".7"/>
+  </g>
+</g>
+</svg>

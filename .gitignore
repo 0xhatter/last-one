@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Signing and certificates: never commit these
+*.p12
+*.p8
+*.cer
+*.pem
+*.key
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node (v1 web source)
+node_modules/
+dist/
+build/
+
+# Claude widget checker output
+claude-widget/sheet-*.png
+claude-widget/review.json
+claude-widget/index.html
+claude-widget/preview.json

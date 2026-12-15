@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sky-top: oklch(58% 0.09 255);
+  --sky-mid: oklch(72% 0.12 255);
+  --sky-low: oklch(80% 0.07 245);
+  --paper: oklch(91% 0.025 83);
+  --paper-deep: oklch(82% 0.025 80);
+  --ink: oklch(20% 0.012 70);
+  --ink-soft: oklch(38% 0.015 70);
+  --case-metal: oklch(80% 0.018 82);
+  --case-dark: oklch(24% 0.015 65);
+  --filter: oklch(70% 0.12 60);
+  --ember: oklch(56% 0.19 32);
+  --line: oklch(20% 0.012 70 / 0.2);
+  font-family: "Helvetica Neue", "Neue Haas Grotesk Text Pro", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--ink);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100dvh;
+  overscroll-behavior: none;
+}
+
+button {
+  font: inherit;
+}
+
+button,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible {
+  outline: 3px solid oklch(92% 0.08 95);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--paper);
+  background: var(--ink);
+}

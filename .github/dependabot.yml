@@ -1,0 +1,8 @@
+# Keeps the GitHub Actions above up to date. The v1 web source in v1-handoff/ is an archive,
+# so its npm packages are left out on purpose.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

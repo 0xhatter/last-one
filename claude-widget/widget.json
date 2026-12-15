@@ -1,0 +1,31 @@
+{
+ "skill": "55f45c6a.7fb89396",
+ "harness": "1.1",
+ "name": "Last One",
+ "prompt": "A daily tally on a flip-top pack: +½ and +1 buttons, undo, time since the last one and the last 7 days. The red lid flips open on each add, a filter tip drops in, and the lid shuts; a button keeps the lid open. Same Last One pack design in every size, heading \"Smoked today\".",
+ "look": {
+  "level": 3,
+  "style": "Real open pack",
+  "idea": "Today's count, and the pack filling tip by tip",
+  "hero": "Today's count beside the open flip-top pack",
+  "archetype": "number",
+  "palette": "carton white, signal red, cork, gold",
+  "type": "default, count 34 (48 in large); serif wordmark on the pack"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": "second"
+  }
+ ]
+}
