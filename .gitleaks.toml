@@ -1,0 +1,11 @@
+# Gitleaks settings for the Secret scan workflow.
+# Uses the default rules, and ignores one known false positive:
+# "cigaretteEntries.v1" is the 1.0 app's local storage key name, not a secret.
+title = "Last One"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Known storage key names that are not secrets"
+regexes = ['''cigaretteEntries\.v1''']
